@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>rag.local</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="dot"></span>
+      <span class="label">rag.local</span>
+      <span class="divider">/</span>
+      <span class="sub">lm-studio</span>
+    </div>
+    <div class="meta" id="status">checking…</div>
+  </header>
+
+  <main>
+    <div id="chat">
+      <div class="empty" id="empty">
+        <h1>Ask your documents.</h1>
+        <p>Answers are grounded in your local corpus only. Run <code>python ingest.py</code> first to index files in <code>./docs</code>.</p>
+        <div class="hints">
+          <span class="hint">try: <em>"summarize this in 3 bullets"</em></span>
+          <span class="hint">try: <em>"what does X mean in context Y?"</em></span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <form id="form">
+    <span class="prompt">›</span>
+    <input id="q" name="q" placeholder="ask…" autocomplete="off" autofocus />
+    <button type="submit" id="send">send</button>
+  </form>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
